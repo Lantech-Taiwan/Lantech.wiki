@@ -23,11 +23,11 @@
 * For Router(CAT3X)(OS4) Layer3(L3): RouterXV4020025
 > https://drive.google.com/file/d/1NwfgDKubeKmBdbD0rDFP_4fWzNN18Tzl/view?usp=sharing
 
-* For Wireless:
-> 
+* For Wireless: apV1.45.39
+> https://drive.google.com/file/d/1WUBbK7YLb4WOsNSM4dDlwfofao5d1zzC/view?usp=sharing
 
-* For OS5:
-> 
+* For OS5: os5V5010001
+> https://drive.google.com/file/d/1NLM2-SS_R2AxcA1q9D6SfG_zlpKc3VAN/view?usp=sharing
 
 * For OS2 R系列:
 > 
