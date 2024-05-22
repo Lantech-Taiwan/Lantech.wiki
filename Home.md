@@ -2,17 +2,17 @@
 
 ## Software Standard Version
 
-* For Switch1(CAT1)(OS1): 
+* For Switch1(CAT1)(OS1): swixV343r133
 > https://drive.google.com/file/d/1HQJ7rtfR3l_2UmLv8TZbCpl8D3D0AaVU/view?usp=sharing
 
-* For Switch1(CAT1)(OS1) PT model (only for PTP): 
+* For Switch1(CAT1)(OS1) PT model (only for PTP): swixV343r86
 > https://drive.google.com/file/d/1QCxA1Im42yVfWgy9qkRjmcbPfZDT6vv6/view?usp=sharing
 
-* For Switch2(CAT2)(OS2):
+* For Switch2(CAT2)(OS2):swix2V2.32
 > https://drive.google.com/file/d/1ifAgpd2cmj79PUP4eoHyBFvDz35jF-AI/view?usp=sharing
 
-* For Router(CAT3)(OS3) Layer2(L2):
-> 
+* For Router(CAT3)(OS3) Layer2(L2):RouterV1020062
+> https://drive.google.com/file/d/134Jf4a3GyEngmAGnq4kMxb0LJ7uYTTWu/view?usp=sharing
 
 * For Router(CAT3)(OS3) Layer(L3):
 > 
