@@ -9,7 +9,7 @@
 > https://drive.google.com/file/d/1QCxA1Im42yVfWgy9qkRjmcbPfZDT6vv6/view?usp=sharing
 
 * For Switch2(CAT2)(OS2):
-> 
+> https://drive.google.com/file/d/1ifAgpd2cmj79PUP4eoHyBFvDz35jF-AI/view?usp=sharing
 
 * For Router(CAT3)(OS3) Layer2(L2):
 > 
