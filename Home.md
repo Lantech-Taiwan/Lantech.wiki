@@ -1,6 +1,6 @@
 # Welcome to the Lantech !
 
-## Software Standard Version
+## Firmware Standard Version
 
 * For Switch1(CAT1)(OS1): swixV343r133
 > https://drive.google.com/file/d/1HQJ7rtfR3l_2UmLv8TZbCpl8D3D0AaVU/view?usp=sharing
